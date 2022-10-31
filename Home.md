@@ -1,9 +1,9 @@
 ### Development
 
 **Main Developers**
-  * Adrián Pérez \<aperez@igalia.com>
   * Jani Hautakangas \<jani@igalia.com>
   * Loïc Le Page \<llepage@igalia.com>
+  * Adrián Pérez \<aperez@igalia.com>
 
 **Roadmap**
   * [Project Roadmap](WPE-Android-Roadmap)
